@@ -19,7 +19,7 @@
             "open_issues": 451,
             "owner": "HumanSignal",
             "repo": "labelImg",
-            "stars": 25016,
+            "stars": 25015,
             "topics": [
               "annotations",
               "deep-learning",
@@ -50,7 +50,7 @@
             "open_issues": 609,
             "owner": "cvat-ai",
             "repo": "cvat",
-            "stars": 17222,
+            "stars": 17227,
             "topics": [
               "annotation",
               "annotation-tool",
@@ -88,11 +88,11 @@
             "id": 58374888,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T10:19:31Z",
-            "open_issues": 98,
+            "last_commit": "2026-11-29T16:06:23Z",
+            "open_issues": 89,
             "owner": "wkentaro",
             "repo": "labelme",
-            "stars": 16348,
+            "stars": 16347,
             "topics": [
               "annotations",
               "classification",
@@ -123,7 +123,7 @@
             "open_issues": 246,
             "owner": "microsoft",
             "repo": "VoTT",
-            "stars": 4425,
+            "stars": 4426,
             "topics": [
               "annotation-tool",
               "cntk",
@@ -159,7 +159,7 @@
             "open_issues": 131,
             "owner": "SkalskiP",
             "repo": "make-sense",
-            "stars": 3572,
+            "stars": 3571,
             "topics": [
               "computer-vision",
               "deep-learning",
@@ -856,7 +856,7 @@
             "open_issues": 11,
             "owner": "katspaugh",
             "repo": "wavesurfer.js",
-            "stars": 10485,
+            "stars": 10486,
             "topics": [
               "audio",
               "javascript",
@@ -1183,7 +1183,7 @@
             "id": 4326197,
             "language": "TypeScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-27T20:27:12Z",
+            "last_commit": "2026-11-29T12:23:06Z",
             "open_issues": 304,
             "owner": "scalableminds",
             "repo": "webknossos",
@@ -1289,7 +1289,7 @@
             "open_issues": 991,
             "owner": "HumanSignal",
             "repo": "label-studio",
-            "stars": 28781,
+            "stars": 28786,
             "topics": [
               "annotation",
               "annotation-tool",
@@ -1320,7 +1320,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:07:46.120Z",
+    "last_updated": "2026-11-29T22:08:59.415Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome data labeling tools",
